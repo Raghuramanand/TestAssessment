@@ -1,0 +1,13 @@
+# Core testing framework
+pytest==9.0.1
+pytest-xdist==3.5.0
+
+# Selenium WebDriver
+selenium==4.31.0
+
+# Language detection and translation
+langdetect==1.0.9
+deep-translator==1.11.4
+
+# HTTP requests
+requests==2.32.5
